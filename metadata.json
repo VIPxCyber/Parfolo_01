@@ -1,0 +1,6 @@
+{
+  "name": "Umarbek Portfolio",
+  "description": "Robbit Akademiyasi talabasi Umarbekning zamonaviy va minimalist qora-oq uslubdagi shaxsiy portfolio sayti.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
